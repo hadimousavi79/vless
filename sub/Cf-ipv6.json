@@ -1,152 +1,152 @@
 [
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:646:30e6:7f40:93e0:bc2c",
+        "ip": "2606:4700:83ba:1372:60ef:d64b:a783:5892",
+        "latency": 168,
+        "line": "CM",
+        "loss": 0,
+        "node": "NETCUP",
+        "speed": 1292,
+        "time": "2026-12-20 21:39:18"
+    },
+    {
+        "colo": "Default",
+        "ip": "2606:4700:9c62:9d96:d7c5:73ba:9755:cd6e",
         "latency": 3,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:c503:3a0f:15ed:a646:d094",
+        "ip": "2606:4700:8de3:a584:2386:d99c:5e48:5555",
         "latency": 3,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:f298:d4b0:5900:83f4:459",
+        "ip": "2606:4700:135:51af:a5a2:2ba2:357:2553",
         "latency": 3,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:c56a:5a17:40e3:b93e:294f",
-        "latency": 3,
+        "ip": "2606:4700:8ddf:a60:855a:b077:64d0:f76d",
+        "latency": 4,
         "line": "CM",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839c:32dc:6c43:ad41:f9c5:ef2d",
-        "latency": 3,
-        "line": "CM",
+        "ip": "2606:4700:83ba:1372:60ef:d64b:a783:5892",
+        "latency": 168,
+        "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:646:30e6:7f40:93e0:bc2c",
+        "ip": "2606:4700:9c62:9d96:d7c5:73ba:9755:cd6e",
         "latency": 3,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:c503:3a0f:15ed:a646:d094",
+        "ip": "2606:4700:8de3:a584:2386:d99c:5e48:5555",
         "latency": 3,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:f298:d4b0:5900:83f4:459",
+        "ip": "2606:4700:135:51af:a5a2:2ba2:357:2553",
         "latency": 3,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:c56a:5a17:40e3:b93e:294f",
-        "latency": 3,
+        "ip": "2606:4700:8ddf:a60:855a:b077:64d0:f76d",
+        "latency": 4,
         "line": "CT",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839c:32dc:6c43:ad41:f9c5:ef2d",
-        "latency": 3,
-        "line": "CT",
+        "ip": "2606:4700:83ba:1372:60ef:d64b:a783:5892",
+        "latency": 168,
+        "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:646:30e6:7f40:93e0:bc2c",
+        "ip": "2606:4700:9c62:9d96:d7c5:73ba:9755:cd6e",
         "latency": 3,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:c503:3a0f:15ed:a646:d094",
+        "ip": "2606:4700:8de3:a584:2386:d99c:5e48:5555",
         "latency": 3,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:839d:f298:d4b0:5900:83f4:459",
+        "ip": "2606:4700:135:51af:a5a2:2ba2:357:2553",
         "latency": 3,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     },
     {
         "colo": "Default",
-        "ip": "2606:4700:1e:c56a:5a17:40e3:b93e:294f",
-        "latency": 3,
+        "ip": "2606:4700:8ddf:a60:855a:b077:64d0:f76d",
+        "latency": 4,
         "line": "CU",
         "loss": 0,
         "node": "NETCUP",
         "speed": 1292,
-        "time": "2026-12-19 19:19:17"
-    },
-    {
-        "colo": "Default",
-        "ip": "2606:4700:839c:32dc:6c43:ad41:f9c5:ef2d",
-        "latency": 3,
-        "line": "CU",
-        "loss": 0,
-        "node": "NETCUP",
-        "speed": 1292,
-        "time": "2026-12-19 19:19:17"
+        "time": "2026-12-20 21:39:18"
     }
 ]
